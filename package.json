@@ -1,0 +1,16 @@
+{
+  "name": "discord-shift-bot",
+  "version": "1.0.0",
+  "description": "Bot Discord pentru pontaj",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "TU",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.15.3"
+  }
+}
+
+
